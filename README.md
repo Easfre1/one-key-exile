@@ -35,6 +35,8 @@ The app is still new. A **"?"** means it is not sure, or it knows no price.
 
 You can change all three keys in the app.
 
+The prices stay 5 seconds. In **Settings** you can choose another time, or **While I hold the key**: then they stay until you let go.
+
 You need:
 
 - Windows 10 (version 2004 or newer) or Windows 11. It does not work on other systems.
@@ -61,6 +63,15 @@ From 0.4.3 on, the app looks for a new version on this page each time it starts,
 Windows may show a blue box: "Windows protected your PC". It comes because the app is not signed, so Windows does not know who made it. To go on, click **More info**, then **Run anyway**. Only do that if you trust this page. If you are not sure, do not run it.
 
 Next to the zip there is a small text file with its SHA-256. With it you can check that your download is the same file.
+
+## Something does not work?
+
+1. In the app, open **Settings**, **App**, and turn on **Problem report**.
+2. Press the key for the prices in the game, where it goes wrong.
+3. Click **Save report**. The app makes one zip file and shows you where it is.
+4. Send that file to the person who gave you the app.
+
+The report has pictures of your game window, and **your chat can be on them**. Look at them before you send it, and do not post it in public. The app itself sends nothing.
 
 ## What it does with your game
 
@@ -115,6 +126,8 @@ We cannot promise what Grinding Gear Games thinks of any tool. You use it at you
 
 ทั้งสามปุ่มเปลี่ยนได้ในแอป
 
+ราคาจะค้างบนจอ 5 วินาที เปลี่ยนเวลาได้ใน **ตั้งค่า** หรือเลือก **ตอนกดปุ่มค้างไว้** ราคาก็จะอยู่จนกว่าจะปล่อยปุ่ม
+
 สิ่งที่ต้องมี:
 
 - Windows 10 (เวอร์ชัน 2004 ขึ้นไป) หรือ Windows 11 เท่านั้น ระบบอื่นใช้ไม่ได้
@@ -141,6 +154,15 @@ We cannot promise what Grinding Gear Games thinks of any tool. You use it at you
 Windows อาจขึ้นกล่องสีฟ้าว่า "Windows protected your PC" เพราะแอปนี้ไม่ได้เซ็นรับรองไว้ Windows เลยไม่รู้ว่าใครทำ ถ้าจะเปิดต่อ ให้กด **More info** แล้วกด **Run anyway** แต่ทำแบบนี้เฉพาะถ้าเชื่อใจหน้านี้เท่านั้น ถ้าไม่แน่ใจก็อย่าเปิด
 
 ข้าง ๆ ไฟล์ zip มีไฟล์ข้อความเล็ก ๆ บอกค่า SHA-256 เอาไว้เช็กได้ว่าไฟล์ที่โหลดมาเป็นไฟล์เดียวกัน
+
+### ถ้ามีอะไรใช้ไม่ได้
+
+1. ในแอป เข้า **ตั้งค่า** หัวข้อ **แอป** แล้วเปิด **รายงานปัญหา**
+2. กดปุ่มดูราคาในเกม ตรงหน้าที่มีปัญหา
+3. กด **บันทึกรายงาน** แอปจะทำไฟล์ zip ให้หนึ่งไฟล์ แล้วเปิดให้ดูว่าอยู่ตรงไหน
+4. ส่งไฟล์นั้นให้คนที่ให้แอปนี้มา
+
+ในรายงานมีภาพหน้าต่างเกม **อาจเห็นแชตของคุณด้วย** เปิดดูก่อนส่ง และอย่าเอาไปโพสต์ที่สาธารณะ ตัวแอปไม่ได้ส่งอะไรออกไปเอง
 
 ### แอปทำอะไรกับเกมบ้าง
 
