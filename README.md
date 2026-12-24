@@ -13,8 +13,8 @@ Up to version 0.4.2 its name was "PoE2 Price Overlay".
 - Rumours: a tier for each island rumour (you can change the tiers)
 - Essences on imprisoned monsters
 - Currency Exchange: the item list
-- Special stash tabs, like Currency or Essence: each stack, a total, and what changed today
-- Your inventory
+- Special stash tabs, like Currency or Essence: each stack, a total, and what changed today (your items and the prices apart)
+- Your inventory, with its own total
 
 You can switch off each of these in **Settings**, **Functions**.
 
@@ -37,6 +37,12 @@ You can change all three keys in the app.
 
 The prices stay 5 seconds. In **Settings** you can choose another time, or **While I hold the key**: then they stay until you let go.
 
+**Controller:** in **Settings**, **Controller** you can choose a button to see the prices. It is tried in the real game with an Xbox-type controller. PlayStation and Nintendo controllers are not tried there yet.
+
+**New prices** come every 30 minutes. In **Settings**, **App** you can choose 5 or 15 minutes for the time the game is open.
+
+**Screenshots and streams** show the prices too. You can switch that off in **Settings**, **Functions**.
+
 You need:
 
 - Windows 10 (version 2004 or newer) or Windows 11. It does not work on other systems.
@@ -58,6 +64,10 @@ Your settings stay.
 
 From 0.4.3 on, the app looks for a new version on this page each time it starts, and updates itself. It needs about 700 MB of free space for that. Do not turn off the PC while it updates.
 
+From 0.4.5 on, there is also a button at the top of the app: **Check for update**. If there is a new version, click **Update**. If that does not work, **Open download page** brings you here.
+
+Your app did not update itself? Then download the newest zip from **Releases** once by hand, unzip it into a new folder, and delete the old one. Your settings stay.
+
 ## The blue Windows warning
 
 Windows may show a blue box: "Windows protected your PC". It comes because the app is not signed, so Windows does not know who made it. To go on, click **More info**, then **Run anyway**. Only do that if you trust this page. If you are not sure, do not run it.
@@ -75,8 +85,9 @@ The report has pictures of your game window, and **your chat can be on them**. L
 
 ## What it does with your game
 
-- It takes one look at the screen each time you press the key for the prices.
-- It sends no keys and no clicks to the game.
+- It takes one look at the screen each time you press the key or the controller button for the prices.
+- It listens to a controller only after you chose a button for it.
+- It sends no keys and no clicks to the game, and nothing to the controller.
 - It does not read or change the game's memory or files.
 - Your screen pictures stay on your PC. The app only gets prices from poe.ninja, item names and pictures from the Path of Exile website and poe.ninja, and new versions from this page.
 
@@ -104,8 +115,8 @@ We cannot promise what Grinding Gear Games thinks of any tool. You use it at you
 - ข่าวลือ: เทียร์ของข่าวลือแต่ละเกาะ (ปรับเทียร์เองได้)
 - เอสเซนส์บนมอนสเตอร์ที่ถูกขังอยู่
 - หน้าแลกเงิน: รายการไอเทม
-- แท็บพิเศษใน stash เช่น Currency หรือ Essence: ราคาแต่ละกอง ยอดรวม และวันนี้เปลี่ยนไปเท่าไหร่
-- ของในกระเป๋า
+- แท็บพิเศษใน stash เช่น Currency หรือ Essence: ราคาแต่ละกอง ยอดรวม และวันนี้เปลี่ยนไปเท่าไหร่ (แยกให้ว่ามาจากของหรือจากราคา)
+- ของในกระเป๋า มียอดรวมแยกของตัวเอง
 
 อันไหนไม่ใช้ ปิดได้ใน **ตั้งค่า** หัวข้อ **ฟังก์ชัน**
 
@@ -128,6 +139,12 @@ We cannot promise what Grinding Gear Games thinks of any tool. You use it at you
 
 ราคาจะค้างบนจอ 5 วินาที เปลี่ยนเวลาได้ใน **ตั้งค่า** หรือเลือก **ตอนกดปุ่มค้างไว้** ราคาก็จะอยู่จนกว่าจะปล่อยปุ่ม
 
+**ใช้จอยก็ได้:** เลือกปุ่มดูราคาได้ใน **ตั้งค่า** หัวข้อ **จอย** ลองในเกมจริงแล้วกับจอยแบบ Xbox ส่วนจอย PlayStation กับ Nintendo ยังไม่ได้ลองในเกม
+
+**ราคาใหม่** มาทุก 30 นาที ถ้าอยากให้ไวขึ้นตอนเปิดเกมอยู่ เลือก 5 หรือ 15 นาทีได้ใน **ตั้งค่า** หัวข้อ **แอป**
+
+**แคปจอหรือสตรีม** ก็เห็นราคาด้วย ถ้าไม่อยากให้เห็น ปิดได้ใน **ตั้งค่า** หัวข้อ **ฟังก์ชัน**
+
 สิ่งที่ต้องมี:
 
 - Windows 10 (เวอร์ชัน 2004 ขึ้นไป) หรือ Windows 11 เท่านั้น ระบบอื่นใช้ไม่ได้
@@ -149,6 +166,10 @@ We cannot promise what Grinding Gear Games thinks of any tool. You use it at you
 
 ตั้งแต่ 0.4.3 ทุกครั้งที่เปิดแอป แอปจะเช็กเวอร์ชันใหม่จากหน้านี้แล้วอัปเดตให้เอง ต้องมีที่ว่างในเครื่องประมาณ 700 MB ตอนกำลังอัปเดตอย่าเพิ่งปิดคอม
 
+ตั้งแต่ 0.4.5 มีปุ่ม **เช็กอัปเดต** อยู่ด้านบนของแอปด้วย ถ้ามีเวอร์ชันใหม่ กด **อัปเดต** ได้เลย ถ้าอัปเดตไม่ได้ กด **เปิดหน้าดาวน์โหลด** แล้วจะมาที่หน้านี้
+
+ถ้าแอปไม่อัปเดตเอง ให้โหลด zip ล่าสุดจาก **Releases** เองครั้งเดียว แตกไฟล์ลงโฟลเดอร์ใหม่ แล้วลบอันเก่าทิ้ง ค่าที่ตั้งไว้ยังอยู่
+
 ### หน้าต่างเตือนสีฟ้าของ Windows
 
 Windows อาจขึ้นกล่องสีฟ้าว่า "Windows protected your PC" เพราะแอปนี้ไม่ได้เซ็นรับรองไว้ Windows เลยไม่รู้ว่าใครทำ ถ้าจะเปิดต่อ ให้กด **More info** แล้วกด **Run anyway** แต่ทำแบบนี้เฉพาะถ้าเชื่อใจหน้านี้เท่านั้น ถ้าไม่แน่ใจก็อย่าเปิด
@@ -166,8 +187,9 @@ Windows อาจขึ้นกล่องสีฟ้าว่า "Windows pr
 
 ### แอปทำอะไรกับเกมบ้าง
 
-- กดปุ่มดูราคาหนึ่งครั้ง แอปดูหน้าจอหนึ่งครั้ง
-- ไม่ส่งปุ่มหรือคลิกอะไรเข้าไปในเกม
+- กดปุ่มดูราคาหนึ่งครั้ง แอปดูหน้าจอหนึ่งครั้ง ไม่ว่าจะกดจากคีย์บอร์ดหรือจอย
+- แอปจะฟังปุ่มจากจอยก็ต่อเมื่อเราเลือกปุ่มไว้แล้วเท่านั้น
+- ไม่ส่งปุ่มหรือคลิกอะไรเข้าไปในเกม และไม่ส่งอะไรไปที่จอย
 - ไม่อ่านและไม่แก้หน่วยความจำหรือไฟล์ของเกม
 - ภาพหน้าจออยู่แค่ในเครื่องของคุณ แอปแค่โหลดราคาจาก poe.ninja ชื่อกับรูปไอเทมจากเว็บของ Path of Exile กับ poe.ninja และเวอร์ชันใหม่จากหน้านี้
 
